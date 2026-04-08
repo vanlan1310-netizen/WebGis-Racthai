@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WebGIS Tra Cứu Điểm Thu Gom Rác - Phường Tam Bình</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="title">
+      <h1>Điểm thu gom rác</h1>
+      <p>Phường Tam Bình, TP.HCM</p>
+    </div>
+    <div class="search">
+      <input id="q" type="text" placeholder="Tìm theo tên/địa chỉ..." />
+      <button id="btnReload">Tải lại</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="sidebar">
+      <h2>Danh sách điểm</h2>
+      <div id="list" class="list"></div>
+      <div class="hint">
+        <p>• Click điểm trên bản đồ để xem thông tin.</p>
+        <p>• Dùng chuột để phóng to/thu nhỏ, kéo để di chuyển.</p>
+      </div>
+    </section>
+
+    <section class="mapwrap">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
